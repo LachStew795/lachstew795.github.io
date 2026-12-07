@@ -1,0 +1,50 @@
+/*
+	Name: Lachlan Stewart
+	University: Southern Illinois University Carbondale
+	Date Developed: November 5, 2026
+	Date Tested: December 6, 2026
+*/
+/* Home-page print stylesheet. Hide navigation and media, preserve readable guide text. */
+@page {
+	margin: 0.7in;
+}
+body {
+	font: 12pt/1.4 Georgia, serif;
+	color: #000;
+	background: #fff;
+}
+.wrap {
+	width: 100%;
+}
+.site-header, .skip, .slicknav_menu, .video, .button, .next {
+	display: none !important;
+}
+main, .hero, .section {
+	padding: 0;
+	margin: 0 0 1em;
+	background: white;
+	border: 0;
+}
+.hero {
+	display: block;
+}
+.hero figure {
+	max-width: 45%;
+	margin: 1em 0;
+}
+h1, h2, h3, a {
+	color: black;
+}
+.cards {
+	display: block;
+}
+.card {
+	padding: .4em 0;
+	border: 0;
+	break-inside: avoid;
+}
+.site-footer {
+	background: white;
+	border-top: 1px solid black;
+	padding-top: 1em;
+}
