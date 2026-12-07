@@ -159,7 +159,6 @@ p {
 	background: var(--green);
 	color: #fff;
 	text-decoration: none;
-	font-weight: 700;
 	border-radius: 5px;
 	border: 1px solid var(--green);
 	cursor: pointer;
